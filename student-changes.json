@@ -73,6 +73,20 @@
     {
       "date": "2026-11-30",
       "period": 2,
+      "className": "2S",
+      "groupName": "",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 2,
       "className": "2FC",
       "groupName": "",
       "sourceTeacher": "IL",
@@ -125,6 +139,20 @@
       "subject": "",
       "message": "Uczniowie przychodzą później",
       "room": ""
+    },
+    {
+      "date": "2026-11-30",
+      "period": 3,
+      "className": "2S",
+      "groupName": "",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Towar jako przedmiot handlu",
+      "message": "Smirnow-Zechman Eleonora",
+      "room": "23"
     },
     {
       "date": "2026-11-30",
@@ -199,6 +227,20 @@
     {
       "date": "2026-11-30",
       "period": 4,
+      "className": "3K",
+      "groupName": "sprzedawca",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "sprzedawca"
+      ],
+      "type": "substitution",
+      "subject": "Język angielski zawodowy",
+      "message": "Wojciechowski Łukasz",
+      "room": "30"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 4,
       "className": "2TFA",
       "groupName": "gr2",
       "sourceTeacher": "IL",
@@ -234,9 +276,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Matematyka",
-      "message": "Bujanowska Iwona",
-      "room": "29"
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
     },
     {
       "date": "2026-11-30",
@@ -251,6 +293,20 @@
       "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
       "message": "Jaworska Edyta",
       "room": "prf2"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 5,
+      "className": "2TH",
+      "groupName": "",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
     },
     {
       "date": "2026-11-30",
@@ -311,6 +367,20 @@
     {
       "date": "2026-11-30",
       "period": 6,
+      "className": "3WA",
+      "groupName": "",
+      "sourceTeacher": "BI",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-11-30",
+      "period": 6,
       "className": "2TFA",
       "groupName": "gr1",
       "sourceTeacher": "JA",
@@ -321,6 +391,20 @@
       "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
       "message": "Jaworska Edyta",
       "room": "prF3"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 6,
+      "className": "2TH",
+      "groupName": "",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Geografia",
+      "message": "Danielewski Paweł",
+      "room": "3"
     },
     {
       "date": "2026-11-30",
@@ -346,9 +430,23 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Technika w produkcji gastronomicznej",
-      "message": "Mocarski Arkadiusz",
-      "room": "27"
+      "subject": "Język angielski",
+      "message": "Galert Anna",
+      "room": "05"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 7,
+      "className": "3FA",
+      "groupName": "",
+      "sourceTeacher": "BI",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Język angielski",
+      "message": "Galert Anna",
+      "room": "05"
     },
     {
       "date": "2026-11-30",
@@ -423,6 +521,20 @@
     {
       "date": "2026-11-30",
       "period": 8,
+      "className": "2K",
+      "groupName": "",
+      "sourceTeacher": "BI",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-11-30",
+      "period": 8,
       "className": "2TFA",
       "groupName": "gr1",
       "sourceTeacher": "JA",
@@ -433,6 +545,20 @@
       "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
       "message": "Jaworska Edyta",
       "room": "prF3"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 8,
+      "className": "1TH",
+      "groupName": "",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia z wychowawcą",
+      "message": "Dalach Krystyna",
+      "room": "22"
     },
     {
       "date": "2026-11-30",
@@ -479,6 +605,20 @@
     {
       "date": "2026-11-30",
       "period": 9,
+      "className": "4TH",
+      "groupName": "",
+      "sourceTeacher": "BI",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-11-30",
+      "period": 9,
       "className": "2TFA",
       "groupName": "gr1",
       "sourceTeacher": "JA",
@@ -489,6 +629,20 @@
       "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
       "message": "Jaworska Edyta",
       "room": "prF3"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 9,
+      "className": "1TH",
+      "groupName": "",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Język angielski",
+      "message": "Galert Anna",
+      "room": "05"
     },
     {
       "date": "2026-11-30",
@@ -517,6 +671,20 @@
       "subject": "Podstawy fryzjerstwa",
       "message": "Krzemińska Beata",
       "room": "2"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 10,
+      "className": "4TH",
+      "groupName": "",
+      "sourceTeacher": "BI",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
     },
     {
       "date": "2026-11-30",
@@ -570,9 +738,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Towar jako przedmiot handlu",
-      "message": "Kosin Anna",
-      "room": "42"
+      "subject": "Biologia",
+      "message": "Sałdyka-Rusek Karolina",
+      "room": "31"
     },
     {
       "date": "2026-11-30",
@@ -587,6 +755,20 @@
       "subject": "Podstawy fryzjerstwa",
       "message": "Danielewski Paweł",
       "room": "22"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 11,
+      "className": "1TFB",
+      "groupName": "",
+      "sourceTeacher": "BI",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
     },
     {
       "date": "2026-11-30",
@@ -646,6 +828,34 @@
     },
     {
       "date": "2026-12-01",
+      "period": 1,
+      "className": "2WA",
+      "groupName": "",
+      "sourceTeacher": "UM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 2,
+      "className": "2WA",
+      "groupName": "gr2",
+      "sourceTeacher": "MF",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
       "period": 2,
       "className": "4TFB",
       "groupName": "",
@@ -657,6 +867,34 @@
       "subject": "Zajęcia praktyczne - projektowanie i wykonywanie fryzur",
       "message": "Kruk Marcin",
       "room": "3"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 2,
+      "className": "1TFH",
+      "groupName": "",
+      "sourceTeacher": "UM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 3,
+      "className": "1TFH",
+      "groupName": "gr2",
+      "sourceTeacher": "MF",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
     },
     {
       "date": "2026-12-01",
@@ -674,6 +912,20 @@
     },
     {
       "date": "2026-12-01",
+      "period": 3,
+      "className": "4TFA",
+      "groupName": "",
+      "sourceTeacher": "ML",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
       "period": 4,
       "className": "4TFB",
       "groupName": "",
@@ -688,6 +940,48 @@
     },
     {
       "date": "2026-12-01",
+      "period": 4,
+      "className": "3CA",
+      "groupName": "",
+      "sourceTeacher": "Nm",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Technologie produkcji cukierniczej",
+      "message": "Mocarski Arkadiusz",
+      "room": "34"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 4,
+      "className": "2FB",
+      "groupName": "",
+      "sourceTeacher": "UM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 5,
+      "className": "1TFA",
+      "groupName": "gr2",
+      "sourceTeacher": "MF",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Zając Ewa",
+      "room": "bib"
+    },
+    {
+      "date": "2026-12-01",
       "period": 5,
       "className": "4TFB",
       "groupName": "",
@@ -703,6 +997,20 @@
     {
       "date": "2026-12-01",
       "period": 5,
+      "className": "3FB",
+      "groupName": "",
+      "sourceTeacher": "ML",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Wychowanie fizyczne",
+      "message": "Antoszewska Joanna",
+      "room": "23"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 5,
       "className": "5TFB",
       "groupName": "",
       "sourceTeacher": "Nm",
@@ -713,6 +1021,20 @@
       "subject": "Matematyka",
       "message": "Filusz Marzena",
       "room": "34"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 5,
+      "className": "5TH",
+      "groupName": "",
+      "sourceTeacher": "UM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Historia",
+      "message": "Zaleska Magdalena",
+      "room": "19"
     },
     {
       "date": "2026-12-01",
@@ -744,6 +1066,20 @@
     },
     {
       "date": "2026-12-01",
+      "period": 6,
+      "className": "5TH",
+      "groupName": "",
+      "sourceTeacher": "UM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
       "period": 7,
       "className": "4TFB",
       "groupName": "",
@@ -755,9 +1091,229 @@
       "subject": "",
       "message": "Uczniowie zwolnieni do domu",
       "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 7,
+      "className": "1TFH",
+      "groupName": "",
+      "sourceTeacher": "Nm",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Fizyka",
+      "message": "Biczysko Wojciech",
+      "room": "23"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 7,
+      "className": "2FB",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Edukacja obywatelska",
+      "message": "Kopij Marcin",
+      "room": "17"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 7,
+      "className": "2TFA",
+      "groupName": "",
+      "sourceTeacher": "UM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 8,
+      "className": "4TH",
+      "groupName": "gr1",
+      "sourceTeacher": "MF",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Język angielski",
+      "message": "Granatowska Mariola",
+      "room": "32"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 8,
+      "className": "2FB",
+      "groupName": "",
+      "sourceTeacher": "JA",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Rozwój kompetencji zawodowych - fryzjerstwo wellness",
+      "message": "Jaworska Edyta",
+      "room": "3"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 8,
+      "className": "3CB",
+      "groupName": "",
+      "sourceTeacher": "MK",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 8,
+      "className": "3FC",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 8,
+      "className": "2TFA",
+      "groupName": "",
+      "sourceTeacher": "UM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 9,
+      "className": "2TFB",
+      "groupName": "",
+      "sourceTeacher": "MF",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia z wychowawcą",
+      "message": "Młynarczyk Paweł",
+      "room": "17"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 9,
+      "className": "2CB",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 10,
+      "className": "1CA",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 11,
+      "className": "1FB",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "date": "2026-12-01",
+      "period": 2,
+      "className": "4TFA",
+      "groupName": "",
+      "sourceTeacher": "ŁW",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "transfer",
+      "toDate": "2026-12-01",
+      "toPeriod": 4,
+      "subject": "Język angielski zawodowy",
+      "teacher": "Wojciechowski Łukasz",
+      "fromRoom": "29",
+      "toRoom": "29"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 1,
+      "className": "3CB",
+      "groupName": "",
+      "sourceTeacher": "Kj",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "transfer",
+      "toDate": "2026-12-01",
+      "toPeriod": 6,
+      "subject": "Edukacja obywatelska",
+      "teacher": "Kopij Marcin",
+      "fromRoom": "4",
+      "toRoom": "4"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 3,
+      "className": "2TFB",
+      "groupName": "",
+      "sourceTeacher": "MB",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "transfer",
+      "toDate": "2026-12-01",
+      "toPeriod": 7,
+      "subject": "Język angielski",
+      "teacher": "Biezmienow Małgorzata",
+      "fromRoom": "43",
+      "toRoom": "43"
+    }
+  ],
   "validFrom": "2026-11-30",
-  "validTo": "2026-12-05"
+  "validTo": "2026-12-06"
 }
