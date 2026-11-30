@@ -264,7 +264,7 @@
       "type": "substitution",
       "subject": "Język angielski",
       "message": "Biezmienow Małgorzata",
-      "room": "34"
+      "room": "27"
     },
     {
       "date": "2026-11-30",
@@ -815,16 +815,30 @@
     {
       "date": "2026-12-01",
       "period": 1,
+      "className": "1TH",
+      "groupName": "gr2",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 1,
       "className": "3FA",
       "groupName": "",
       "sourceTeacher": "IL",
       "sourceGroups": [
         "Cała klasa"
       ],
-      "type": "substitution",
-      "subject": "Doradztwo zawodowe",
-      "message": "Krzemińska Beata",
-      "room": "2"
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
     },
     {
       "date": "2026-12-01",
@@ -871,6 +885,20 @@
     {
       "date": "2026-12-01",
       "period": 2,
+      "className": "1TH",
+      "groupName": "gr2",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 2,
       "className": "1TFH",
       "groupName": "",
       "sourceTeacher": "UM",
@@ -913,6 +941,20 @@
     {
       "date": "2026-12-01",
       "period": 3,
+      "className": "1TH",
+      "groupName": "gr2",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 3,
       "className": "4TFA",
       "groupName": "",
       "sourceTeacher": "ML",
@@ -937,6 +979,20 @@
       "subject": "Zajęcia praktyczne - projektowanie i wykonywanie fryzur",
       "message": "Kruk Marcin",
       "room": "3"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 4,
+      "className": "1TH",
+      "groupName": "gr2",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Pracownia sprzedaży",
+      "message": "Skarupa Agnieszka",
+      "room": "41"
     },
     {
       "date": "2026-12-01",
@@ -993,6 +1049,20 @@
       "subject": "Zajęcia praktyczne - projektowanie i wykonywanie fryzur",
       "message": "Kruk Marcin",
       "room": "3"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 5,
+      "className": "1TH",
+      "groupName": "gr2",
+      "sourceTeacher": "AO",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Pracownia sprzedaży",
+      "message": "Skarupa Agnieszka",
+      "room": "41"
     },
     {
       "date": "2026-12-01",
@@ -1091,6 +1161,20 @@
       "subject": "",
       "message": "Uczniowie zwolnieni do domu",
       "room": ""
+    },
+    {
+      "date": "2026-12-01",
+      "period": 7,
+      "className": "3FB",
+      "groupName": "",
+      "sourceTeacher": "SM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
     },
     {
       "date": "2026-12-01",
@@ -1214,9 +1298,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Zajęcia z wychowawcą",
-      "message": "Młynarczyk Paweł",
-      "room": "17"
+      "subject": "Podstawy fryzjerstwa",
+      "message": "Krzemińska Beata",
+      "room": "2"
     },
     {
       "date": "2026-12-01",
@@ -1235,6 +1319,20 @@
     {
       "date": "2026-12-01",
       "period": 10,
+      "className": "2FB",
+      "groupName": "",
+      "sourceTeacher": "SM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Podstawy fryzjerstwa",
+      "message": "Krzemińska Beata",
+      "room": "2"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 10,
       "className": "1CA",
       "groupName": "",
       "sourceTeacher": "EO",
@@ -1249,6 +1347,20 @@
     {
       "date": "2026-12-01",
       "period": 11,
+      "className": "2FB",
+      "groupName": "",
+      "sourceTeacher": "SM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Podstawy fryzjerstwa",
+      "message": "Krzemińska Beata",
+      "room": "2"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 11,
       "className": "1FB",
       "groupName": "",
       "sourceTeacher": "EO",
@@ -1259,9 +1371,183 @@
       "subject": "",
       "message": "Uczniowie zwolnieni do domu",
       "room": ""
+    },
+    {
+      "date": "2026-12-02",
+      "period": 6,
+      "className": "2CA",
+      "groupName": "",
+      "sourceTeacher": "ML",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia z wychowawcą",
+      "message": "Kaszak Maria",
+      "room": "28"
+    },
+    {
+      "date": "2026-12-02",
+      "period": 7,
+      "className": "2CA",
+      "groupName": "",
+      "sourceTeacher": "ML",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia z wychowawcą",
+      "message": "Kaszak Maria",
+      "room": "28"
+    },
+    {
+      "date": "2026-12-03",
+      "period": 1,
+      "className": "2FA",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Podstawy fryzjerstwa",
+      "message": "Jaworska Edyta",
+      "room": "3"
+    },
+    {
+      "date": "2026-12-03",
+      "period": 3,
+      "className": "2FA",
+      "groupName": "",
+      "sourceTeacher": "IL",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Rozwój kompetencji zawodowych - Fryzjerstwo naturalne",
+      "message": "Jaworska Edyta",
+      "room": "09"
+    },
+    {
+      "date": "2026-12-03",
+      "period": 4,
+      "className": "2FA",
+      "groupName": "",
+      "sourceTeacher": "IL",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Rozwój kompetencji zawodowych - Fryzjerstwo naturalne",
+      "message": "Jaworska Edyta",
+      "room": "09"
+    },
+    {
+      "date": "2026-12-03",
+      "period": 5,
+      "className": "1FA",
+      "groupName": "",
+      "sourceTeacher": "IL",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Rozwój kompetencji zawodowych - Fryzjerstwo naturalne",
+      "message": "Jaworska Edyta",
+      "room": "09"
+    },
+    {
+      "date": "2026-12-03",
+      "period": 7,
+      "className": "1FA",
+      "groupName": "",
+      "sourceTeacher": "JA",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Techniki fryzjerskie",
+      "message": "Jaworska Edyta",
+      "room": "3"
+    },
+    {
+      "date": "2026-12-03",
+      "period": 8,
+      "className": "1FA",
+      "groupName": "",
+      "sourceTeacher": "JA",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Techniki fryzjerskie",
+      "message": "Jaworska Edyta",
+      "room": "3"
+    },
+    {
+      "date": "2026-12-03",
+      "period": 9,
+      "className": "4TFB",
+      "groupName": "",
+      "sourceTeacher": "JA",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-03",
+      "period": 10,
+      "className": "4TFB",
+      "groupName": "",
+      "sourceTeacher": "JA",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
     }
   ],
   "transfers": [
+    {
+      "date": "2026-11-30",
+      "period": 4,
+      "className": "2K",
+      "groupName": "",
+      "sourceTeacher": "Mr",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "room",
+      "toDate": "2026-11-30",
+      "toPeriod": 4,
+      "subject": "Rozwój kompetencji zawodowych - Zasady zdrowego żywienia",
+      "teacher": "Mocarski Arkadiusz",
+      "fromRoom": "40",
+      "toRoom": "34"
+    },
+    {
+      "date": "2026-11-30",
+      "period": 5,
+      "className": "2K",
+      "groupName": "",
+      "sourceTeacher": "Mr",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "room",
+      "toDate": "2026-11-30",
+      "toPeriod": 5,
+      "subject": "Rozwój kompetencji zawodowych - Zasady zdrowego żywienia",
+      "teacher": "Mocarski Arkadiusz",
+      "fromRoom": "40",
+      "toRoom": "34"
+    },
     {
       "date": "2026-12-01",
       "period": 2,
