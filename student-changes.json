@@ -1304,6 +1304,20 @@
     },
     {
       "date": "2026-12-01",
+      "period": 9,
+      "className": "2CB",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
       "period": 10,
       "className": "2FB",
       "groupName": "",
@@ -1318,6 +1332,20 @@
     },
     {
       "date": "2026-12-01",
+      "period": 10,
+      "className": "1CA",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-01",
       "period": 11,
       "className": "2FB",
       "groupName": "",
@@ -1329,6 +1357,20 @@
       "subject": "Podstawy fryzjerstwa",
       "message": "Krzemińska Beata",
       "room": "2"
+    },
+    {
+      "date": "2026-12-01",
+      "period": 11,
+      "className": "1FB",
+      "groupName": "",
+      "sourceTeacher": "EO",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
     },
     {
       "date": "2026-12-02",
@@ -1578,9 +1620,9 @@
         "gr2"
       ],
       "type": "substitution",
-      "subject": "Informatyka",
-      "message": "Najwer Maciej",
-      "room": "42"
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
     },
     {
       "date": "2026-12-02",
@@ -1795,6 +1837,20 @@
     {
       "date": "2026-12-02",
       "period": 7,
+      "className": "4TFB",
+      "groupName": "",
+      "sourceTeacher": "FL",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-02",
+      "period": 7,
       "className": "1CB",
       "groupName": "cukiernik",
       "sourceTeacher": "MK",
@@ -1879,6 +1935,20 @@
     {
       "date": "2026-12-02",
       "period": 8,
+      "className": "4TFA",
+      "groupName": "",
+      "sourceTeacher": "FL",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-02",
+      "period": 8,
       "className": "1CB",
       "groupName": "cukiernik",
       "sourceTeacher": "MK",
@@ -1952,6 +2022,20 @@
       "className": "2TH",
       "groupName": "",
       "sourceTeacher": "BI",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-02",
+      "period": 9,
+      "className": "4TFA",
+      "groupName": "",
+      "sourceTeacher": "FL",
       "sourceGroups": [
         "Cała klasa"
       ],
@@ -2593,6 +2677,20 @@
     {
       "date": "2026-12-03",
       "period": 8,
+      "className": "4TFB",
+      "groupName": "",
+      "sourceTeacher": "FL",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Doradztwo zawodowe",
+      "message": "Krzemińska Beata",
+      "room": "5"
+    },
+    {
+      "date": "2026-12-03",
+      "period": 8,
       "className": "1FA",
       "groupName": "",
       "sourceTeacher": "JA",
@@ -2733,6 +2831,20 @@
     {
       "date": "2026-12-04",
       "period": 1,
+      "className": "2TFB",
+      "groupName": "gr2",
+      "sourceTeacher": "EM",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Danielewski Paweł",
+      "room": "6"
+    },
+    {
+      "date": "2026-12-04",
+      "period": 1,
       "className": "4TH",
       "groupName": "",
       "sourceTeacher": "AO",
@@ -2753,10 +2865,10 @@
       "sourceGroups": [
         "Cała klasa"
       ],
-      "type": "substitution",
-      "subject": "Podstawy fryzjerstwa",
-      "message": "Leńczowska Iwona",
-      "room": "2"
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
     },
     {
       "date": "2026-12-04",
@@ -2784,6 +2896,20 @@
       "subject": "",
       "message": "Uczniowie przychodzą później",
       "room": ""
+    },
+    {
+      "date": "2026-12-04",
+      "period": 2,
+      "className": "2TFB",
+      "groupName": "gr2",
+      "sourceTeacher": "EM",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Danielewski Paweł",
+      "room": "6"
     },
     {
       "date": "2026-12-04",
@@ -2871,6 +2997,20 @@
     {
       "date": "2026-12-04",
       "period": 3,
+      "className": "2TFB",
+      "groupName": "gr2",
+      "sourceTeacher": "EM",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Danielewski Paweł",
+      "room": "6"
+    },
+    {
+      "date": "2026-12-04",
+      "period": 3,
       "className": "4TH",
       "groupName": "",
       "sourceTeacher": "AO",
@@ -2909,6 +3049,20 @@
       "subject": "",
       "message": "Uczniowie przychodzą później",
       "room": ""
+    },
+    {
+      "date": "2026-12-04",
+      "period": 4,
+      "className": "2TFB",
+      "groupName": "gr2",
+      "sourceTeacher": "EM",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Danielewski Paweł",
+      "room": "6"
     },
     {
       "date": "2026-12-04",
@@ -2997,6 +3151,20 @@
     {
       "date": "2026-12-04",
       "period": 5,
+      "className": "2TFB",
+      "groupName": "gr2",
+      "sourceTeacher": "EM",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Danielewski Paweł",
+      "room": "6"
+    },
+    {
+      "date": "2026-12-04",
+      "period": 5,
       "className": "1S",
       "groupName": "",
       "sourceTeacher": "AO",
@@ -3081,6 +3249,20 @@
     {
       "date": "2026-12-04",
       "period": 6,
+      "className": "2TFB",
+      "groupName": "gr2",
+      "sourceTeacher": "EM",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Danielewski Paweł",
+      "room": "6"
+    },
+    {
+      "date": "2026-12-04",
+      "period": 6,
       "className": "1S",
       "groupName": "",
       "sourceTeacher": "AO",
@@ -3129,10 +3311,24 @@
       "sourceGroups": [
         "Cała klasa"
       ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-04",
+      "period": 7,
+      "className": "2TFB",
+      "groupName": "gr2",
+      "sourceTeacher": "EM",
+      "sourceGroups": [
+        "gr2"
+      ],
       "type": "substitution",
-      "subject": "Techniki fryzjerskie",
-      "message": "Leńczowska Iwona",
-      "room": "3"
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Danielewski Paweł",
+      "room": "6"
     },
     {
       "date": "2026-12-04",
@@ -3171,10 +3367,10 @@
       "sourceGroups": [
         "Cała klasa"
       ],
-      "type": "substitution",
-      "subject": "Techniki fryzjerskie",
-      "message": "Leńczowska Iwona",
-      "room": "3"
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
     },
     {
       "date": "2026-12-04",
@@ -3256,9 +3452,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Techniki fryzjerskie",
-      "message": "Leńczowska Iwona",
-      "room": "3"
+      "subject": "Chemia",
+      "message": "Kończyńska Małgorzata",
+      "room": "34"
     },
     {
       "date": "2026-12-04",
@@ -3327,7 +3523,7 @@
       ],
       "type": "substitution",
       "subject": "Techniki fryzjerskie",
-      "message": "Leńczowska Iwona",
+      "message": "Danielewski Paweł",
       "room": "3"
     },
     {
@@ -3444,6 +3640,23 @@
       "teacher": "Biezmienow Małgorzata",
       "fromRoom": "43",
       "toRoom": "43"
+    },
+    {
+      "date": "2026-12-02",
+      "period": 5,
+      "className": "1S",
+      "groupName": "",
+      "sourceTeacher": "DS",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "room",
+      "toDate": "2026-12-02",
+      "toPeriod": 5,
+      "subject": "Rozwój kompetencji zawodowych - kompetencje zawodowe",
+      "teacher": "Socha Dariusz",
+      "fromRoom": "3",
+      "toRoom": "42"
     },
     {
       "date": "2026-12-02",
