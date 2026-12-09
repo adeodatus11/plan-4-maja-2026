@@ -85,6 +85,105 @@
             title: "Narodowe Święto Niepodległości — dzień wolny",
             note: "Dzień ustawowo wolny od pracy. W szkole nie odbywają się zajęcia.",
         },
+        "2026-12-23": {
+            dayOff: true,
+            title: "Zimowa przerwa świąteczna — dzień wolny od zajęć",
+            note: "Zimowa przerwa świąteczna 23–31 grudnia 2026 r. W szkole nie odbywają się zajęcia dydaktyczne. Zajęcia wracają w poniedziałek 4 stycznia 2027 r.",
+        },
+        "2026-12-24": {
+            dayOff: true,
+            title: "Zimowa przerwa świąteczna — dzień wolny od zajęć",
+            note: "Zimowa przerwa świąteczna 23–31 grudnia 2026 r. W szkole nie odbywają się zajęcia dydaktyczne. Zajęcia wracają w poniedziałek 4 stycznia 2027 r.",
+        },
+        "2026-12-25": {
+            dayOff: true,
+            title: "Boże Narodzenie — dzień ustawowo wolny",
+            note: "Zimowa przerwa świąteczna 23–31 grudnia 2026 r. W szkole nie odbywają się zajęcia dydaktyczne. Zajęcia wracają w poniedziałek 4 stycznia 2027 r.",
+        },
+        "2026-12-28": {
+            dayOff: true,
+            title: "Zimowa przerwa świąteczna — dzień wolny od zajęć",
+            note: "Zimowa przerwa świąteczna 23–31 grudnia 2026 r. W szkole nie odbywają się zajęcia dydaktyczne. Zajęcia wracają w poniedziałek 4 stycznia 2027 r.",
+        },
+        "2026-12-29": {
+            dayOff: true,
+            title: "Zimowa przerwa świąteczna — dzień wolny od zajęć",
+            note: "Zimowa przerwa świąteczna 23–31 grudnia 2026 r. W szkole nie odbywają się zajęcia dydaktyczne. Zajęcia wracają w poniedziałek 4 stycznia 2027 r.",
+        },
+        "2026-12-30": {
+            dayOff: true,
+            title: "Zimowa przerwa świąteczna — dzień wolny od zajęć",
+            note: "Zimowa przerwa świąteczna 23–31 grudnia 2026 r. W szkole nie odbywają się zajęcia dydaktyczne. Zajęcia wracają w poniedziałek 4 stycznia 2027 r.",
+        },
+        "2026-12-31": {
+            dayOff: true,
+            title: "Zimowa przerwa świąteczna — dzień wolny od zajęć",
+            note: "Zimowa przerwa świąteczna 23–31 grudnia 2026 r. W szkole nie odbywają się zajęcia dydaktyczne. Zajęcia wracają w poniedziałek 4 stycznia 2027 r.",
+        },
+        "2027-01-01": {
+            dayOff: true,
+            title: "Nowy Rok — dzień ustawowo wolny",
+            note: "W szkole nie odbywają się zajęcia.",
+        },
+        "2027-01-06": {
+            dayOff: true,
+            title: "Trzech Króli — dzień ustawowo wolny",
+            note: "W szkole nie odbywają się zajęcia.",
+        },
+        "2027-01-08": {
+            title: "Egzamin zawodowy — dzień wolny od zajęć dydaktycznych dla klas technikum i branżowej szkoły I stopnia",
+            note: "Klasy 1–5 technikum i klasy 1–3 branżowej szkoły I stopnia nie mają w tym dniu zajęć. Klasy branżowej szkoły II stopnia — zajęcia według planu.",
+        },
+        "2027-01-18": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-19": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-20": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-21": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-22": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-25": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-26": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-27": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-28": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
+        "2027-01-29": {
+            dayOff: true,
+            title: "Ferie zimowe — dzień wolny od zajęć",
+            note: "Ferie zimowe 18–31 stycznia 2027 r. Zajęcia w II półroczu rozpoczynają się w poniedziałek 1 lutego 2027 r.",
+        },
     };
 
     function applyLessonTimes(table, times) {
@@ -180,10 +279,13 @@
     const addDays = (date, n) => { const d = new Date(date+"T12:00:00Z"); d.setUTCDate(d.getUTCDate()+n); return d.toISOString().slice(0,10); };
     const validDate = value => /^\d{4}-\d{2}-\d{2}$/.test(value || "") && !Number.isNaN(new Date(value+"T12:00:00Z").getTime()) && new Date(value+"T12:00:00Z").toISOString().slice(0,10) === value;
     let selectedDate, payload;
+    // Okres planu z atrybutów strony (data-plan-from / data-plan-to); domyślnie plan z 07.09.2026.
+    const PLAN_FROM = validDate(document.documentElement.dataset.planFrom) ? document.documentElement.dataset.planFrom : "2026-09-07";
+    const PLAN_TO = validDate(document.documentElement.dataset.planTo) ? document.documentElement.dataset.planTo : "2026-12-11";
     const controls = document.createElement("section");
     controls.className = "plan-date-controls";
     controls.setAttribute("aria-label", "Wybór daty planu");
-    controls.innerHTML = `<div class="date-actions"><button id="plan-prev" type="button" aria-label="Poprzedni dzień">←</button><label for="plan-date">Data planu<input id="plan-date" type="date" min="2026-09-07" max="2026-12-11"></label><button id="plan-next" type="button" aria-label="Następny dzień">→</button><button id="plan-today" type="button">Dzisiaj</button></div><h2 id="selected-plan-date" aria-live="polite">Wczytywanie daty planu…</h2><p id="plan-data-status" role="status">Wczytywanie zastępstw…</p><div id="plan-special-day" class="special-day" hidden><strong></strong><p></p></div><div id="plan-week-days" class="date-actions" aria-label="Dni wybranego tygodnia"></div>`;
+    controls.innerHTML = `<div class="date-actions"><button id="plan-prev" type="button" aria-label="Poprzedni dzień">←</button><label for="plan-date">Data planu<input id="plan-date" type="date" min="${PLAN_FROM}" max="${PLAN_TO}"></label><button id="plan-next" type="button" aria-label="Następny dzień">→</button><button id="plan-today" type="button">Dzisiaj</button></div><h2 id="selected-plan-date" aria-live="polite">Wczytywanie daty planu…</h2><p id="plan-data-status" role="status">Wczytywanie zastępstw…</p><div id="plan-special-day" class="special-day" hidden><strong></strong><p></p></div><div id="plan-week-days" class="date-actions" aria-label="Dni wybranego tygodnia"></div>`;
     document.querySelector(".topbar").after(controls);
     const input = document.getElementById("plan-date");
     const status = document.getElementById("plan-data-status");
@@ -246,7 +348,7 @@
             }
         }
         if (weekend) status.textContent="Dzień wolny od regularnych lekcji.";
-        if (outside) status.textContent="Data poza okresem obowiązywania tego planu (07.09–11.12.2026).";
+        if (outside) status.textContent=`Data poza okresem obowiązywania tego planu (${PLAN_FROM.split("-").reverse().join(".")}–${PLAN_TO.split("-").reverse().join(".")}).`;
         tables.forEach(showDay);
     }
     input.onchange=()=>renderDate(input.value);
@@ -257,6 +359,8 @@
     let defaultDate = isoToday();
     if (dayIndex(defaultDate) === 0) defaultDate=addDays(defaultDate,1);
     else if (dayIndex(defaultDate) === 6) defaultDate=addDays(defaultDate,2);
+    if (defaultDate < PLAN_FROM) defaultDate = PLAN_FROM;
+    else if (defaultDate > PLAN_TO) defaultDate = PLAN_TO;
     selectedDate=validDate(initial) ? initial : defaultDate;
     fetch("student-changes.json", { cache: "no-store" })
         .then(response => {if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json();})
