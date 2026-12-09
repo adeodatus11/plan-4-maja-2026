@@ -114,6 +114,23 @@
             gap: .45rem;
         }
 
+        .nav-group-heading {
+            margin: 0 0 .45rem;
+            color: var(--muted);
+            font-size: .72rem;
+            font-weight: 800;
+        }
+
+        .nav-separator {
+            margin: .9rem 0;
+            border: 0;
+            border-top: 2px solid var(--line-strong);
+        }
+
+        .mobile-separator {
+            display: none;
+        }
+
         .class-link {
             display: inline-flex;
             min-height: 2.55rem;
@@ -370,6 +387,14 @@
                 -webkit-overflow-scrolling: touch;
             }
 
+            .mobile-classes .mobile-separator {
+                display: block;
+                flex: 0 0 2px;
+                align-self: stretch;
+                margin: .2rem .15rem;
+                background: var(--line-strong);
+            }
+
             .mobile-classes .class-link {
                 flex: 0 0 auto;
                 min-width: 4.35rem;
@@ -510,6 +535,31 @@
 <div class="layout">
     <nav aria-label="Wybór oddziału">
         <div class="nav-heading">Oddziały</div>
+        <div class="nav-group-heading">Branżowa szkoła II stopnia</div>
+        <div class="class-list">
+                <a class="class-link" href="#1B">1B</a>
+                <a class="class-link" href="#4B">4B</a>
+        </div>
+        <hr class="nav-separator">
+        <div class="nav-group-heading">Technikum</div>
+        <div class="class-list">
+                <a class="class-link" href="#1TFA">1TFA</a>
+                <a class="class-link" href="#1TFB">1TFB</a>
+                <a class="class-link" href="#1TFH">1TFH</a>
+                <a class="class-link" href="#1TH">1TH</a>
+                <a class="class-link" href="#2TFA">2TFA</a>
+                <a class="class-link" href="#2TFB">2TFB</a>
+                <a class="class-link" href="#2TH">2TH</a>
+                <a class="class-link" href="#3TFA">3TFA</a>
+                <a class="class-link" href="#3TFB">3TFB</a>
+                <a class="class-link" href="#4TFA">4TFA</a>
+                <a class="class-link" href="#4TFB">4TFB</a>
+                <a class="class-link" href="#4TH">4TH</a>
+                <a class="class-link" href="#5TFB">5TFB</a>
+                <a class="class-link" href="#5TH">5TH</a>
+        </div>
+        <hr class="nav-separator">
+        <div class="nav-group-heading">Branżowa szkoła I stopnia</div>
         <div class="class-list">
                 <a class="class-link" href="#1CA">1CA</a>
                 <a class="class-link" href="#1CB">1CB</a>
@@ -518,13 +568,8 @@
                 <a class="class-link" href="#1FC">1FC</a>
                 <a class="class-link" href="#1K">1K</a>
                 <a class="class-link" href="#1S">1S</a>
-                <a class="class-link" href="#1TFA">1TFA</a>
-                <a class="class-link" href="#1TFB">1TFB</a>
-                <a class="class-link" href="#1TFH">1TFH</a>
-                <a class="class-link" href="#1TH">1TH</a>
                 <a class="class-link" href="#1WA">1WA</a>
                 <a class="class-link" href="#1WB">1WB</a>
-                <a class="class-link" href="#1B">1B</a>
                 <a class="class-link" href="#2CA">2CA</a>
                 <a class="class-link" href="#2CB">2CB</a>
                 <a class="class-link" href="#2FA">2FA</a>
@@ -532,9 +577,6 @@
                 <a class="class-link" href="#2FC">2FC</a>
                 <a class="class-link" href="#2K">2K</a>
                 <a class="class-link" href="#2S">2S</a>
-                <a class="class-link" href="#2TFA">2TFA</a>
-                <a class="class-link" href="#2TFB">2TFB</a>
-                <a class="class-link" href="#2TH">2TH</a>
                 <a class="class-link" href="#2WA">2WA</a>
                 <a class="class-link" href="#3CA">3CA</a>
                 <a class="class-link" href="#3CB">3CB</a>
@@ -542,15 +584,7 @@
                 <a class="class-link" href="#3FB">3FB</a>
                 <a class="class-link" href="#3FC">3FC</a>
                 <a class="class-link" href="#3K">3K</a>
-                <a class="class-link" href="#3TFA">3TFA</a>
-                <a class="class-link" href="#3TFB">3TFB</a>
                 <a class="class-link" href="#3WA">3WA</a>
-                <a class="class-link" href="#4B">4B</a>
-                <a class="class-link" href="#4TFA">4TFA</a>
-                <a class="class-link" href="#4TFB">4TFB</a>
-                <a class="class-link" href="#4TH">4TH</a>
-                <a class="class-link" href="#5TFB">5TFB</a>
-                <a class="class-link" href="#5TH">5TH</a>
         </div>
     </nav>
     <main>
@@ -559,6 +593,24 @@
             <div class="date-badge">Plan lekcji obowiązuje od 14.12.2026</div>
         </div>
         <div class="mobile-classes" aria-label="Wybór oddziału">
+                <a class="class-link" href="#1B">1B</a>
+                <a class="class-link" href="#4B">4B</a>
+                <span class="mobile-separator" aria-hidden="true"></span>
+                <a class="class-link" href="#1TFA">1TFA</a>
+                <a class="class-link" href="#1TFB">1TFB</a>
+                <a class="class-link" href="#1TFH">1TFH</a>
+                <a class="class-link" href="#1TH">1TH</a>
+                <a class="class-link" href="#2TFA">2TFA</a>
+                <a class="class-link" href="#2TFB">2TFB</a>
+                <a class="class-link" href="#2TH">2TH</a>
+                <a class="class-link" href="#3TFA">3TFA</a>
+                <a class="class-link" href="#3TFB">3TFB</a>
+                <a class="class-link" href="#4TFA">4TFA</a>
+                <a class="class-link" href="#4TFB">4TFB</a>
+                <a class="class-link" href="#4TH">4TH</a>
+                <a class="class-link" href="#5TFB">5TFB</a>
+                <a class="class-link" href="#5TH">5TH</a>
+                <span class="mobile-separator" aria-hidden="true"></span>
                 <a class="class-link" href="#1CA">1CA</a>
                 <a class="class-link" href="#1CB">1CB</a>
                 <a class="class-link" href="#1FA">1FA</a>
@@ -566,13 +618,8 @@
                 <a class="class-link" href="#1FC">1FC</a>
                 <a class="class-link" href="#1K">1K</a>
                 <a class="class-link" href="#1S">1S</a>
-                <a class="class-link" href="#1TFA">1TFA</a>
-                <a class="class-link" href="#1TFB">1TFB</a>
-                <a class="class-link" href="#1TFH">1TFH</a>
-                <a class="class-link" href="#1TH">1TH</a>
                 <a class="class-link" href="#1WA">1WA</a>
                 <a class="class-link" href="#1WB">1WB</a>
-                <a class="class-link" href="#1B">1B</a>
                 <a class="class-link" href="#2CA">2CA</a>
                 <a class="class-link" href="#2CB">2CB</a>
                 <a class="class-link" href="#2FA">2FA</a>
@@ -580,9 +627,6 @@
                 <a class="class-link" href="#2FC">2FC</a>
                 <a class="class-link" href="#2K">2K</a>
                 <a class="class-link" href="#2S">2S</a>
-                <a class="class-link" href="#2TFA">2TFA</a>
-                <a class="class-link" href="#2TFB">2TFB</a>
-                <a class="class-link" href="#2TH">2TH</a>
                 <a class="class-link" href="#2WA">2WA</a>
                 <a class="class-link" href="#3CA">3CA</a>
                 <a class="class-link" href="#3CB">3CB</a>
@@ -590,15 +634,7 @@
                 <a class="class-link" href="#3FB">3FB</a>
                 <a class="class-link" href="#3FC">3FC</a>
                 <a class="class-link" href="#3K">3K</a>
-                <a class="class-link" href="#3TFA">3TFA</a>
-                <a class="class-link" href="#3TFB">3TFB</a>
                 <a class="class-link" href="#3WA">3WA</a>
-                <a class="class-link" href="#4B">4B</a>
-                <a class="class-link" href="#4TFA">4TFA</a>
-                <a class="class-link" href="#4TFB">4TFB</a>
-                <a class="class-link" href="#4TH">4TH</a>
-                <a class="class-link" href="#5TFB">5TFB</a>
-                <a class="class-link" href="#5TH">5TH</a>
         </div>
         <div class="table-shell">
 <table class="plan" id="1CA">

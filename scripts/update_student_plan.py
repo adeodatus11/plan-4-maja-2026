@@ -185,11 +185,54 @@ def newest_teacher_plan() -> Path:
     return plans[-1]
 
 
+SCHOOL_GROUPS = (
+    ("bs2", "Branżowa szkoła II stopnia"),
+    ("technikum", "Technikum"),
+    ("bs1", "Branżowa szkoła I stopnia"),
+)
+
+
+def school_group(plan_id: str) -> str:
+    """Typ szkoły po nazwie oddziału: 1B, 4B = BS II; 1TFA, 5TH = technikum; reszta = BS I."""
+    if re.fullmatch(r"\d+B", plan_id):
+        return "bs2"
+    if re.fullmatch(r"\d+T\w*", plan_id):
+        return "technikum"
+    return "bs1"
+
+
+def grouped_class_ids(class_ids: list[str]) -> list[tuple[str, list[str]]]:
+    groups = []
+    for key, label in SCHOOL_GROUPS:
+        ids = [plan_id for plan_id in class_ids if school_group(plan_id) == key]
+        if ids:
+            groups.append((label, ids))
+    return groups
+
+
+def class_link(plan_id: str) -> str:
+    return f'<a class="class-link" href="#{html.escape(plan_id)}">{html.escape(plan_id)}</a>'
+
+
 def nav_links(class_ids: list[str]) -> str:
-    return "\n".join(
-        f'                <a class="class-link" href="#{html.escape(plan_id)}">{html.escape(plan_id)}</a>'
-        for plan_id in class_ids
-    )
+    parts = []
+    for index, (label, ids) in enumerate(grouped_class_ids(class_ids)):
+        if index:
+            parts.append('        <hr class="nav-separator">')
+        parts.append(f'        <div class="nav-group-heading">{html.escape(label)}</div>')
+        parts.append('        <div class="class-list">')
+        parts.extend(f"                {class_link(plan_id)}" for plan_id in ids)
+        parts.append("        </div>")
+    return "\n".join(parts)
+
+
+def mobile_nav_links(class_ids: list[str]) -> str:
+    parts = []
+    for index, (label, ids) in enumerate(grouped_class_ids(class_ids)):
+        if index:
+            parts.append('                <span class="mobile-separator" aria-hidden="true"></span>')
+        parts.extend(f"                {class_link(plan_id)}" for plan_id in ids)
+    return "\n".join(parts)
 
 
 def render_page(source_text: str, class_ids: list[str], tables: list[str]) -> str:
@@ -310,6 +353,23 @@ def render_page(source_text: str, class_ids: list[str], tables: list[str]) -> st
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: .45rem;
+        }}
+
+        .nav-group-heading {{
+            margin: 0 0 .45rem;
+            color: var(--muted);
+            font-size: .72rem;
+            font-weight: 800;
+        }}
+
+        .nav-separator {{
+            margin: .9rem 0;
+            border: 0;
+            border-top: 2px solid var(--line-strong);
+        }}
+
+        .mobile-separator {{
+            display: none;
         }}
 
         .class-link {{
@@ -545,6 +605,14 @@ def render_page(source_text: str, class_ids: list[str], tables: list[str]) -> st
                 -webkit-overflow-scrolling: touch;
             }}
 
+            .mobile-classes .mobile-separator {{
+                display: block;
+                flex: 0 0 2px;
+                align-self: stretch;
+                margin: .2rem .15rem;
+                background: var(--line-strong);
+            }}
+
             .mobile-classes .class-link {{
                 flex: 0 0 auto;
                 min-width: 4.35rem;
@@ -668,9 +736,7 @@ def render_page(source_text: str, class_ids: list[str], tables: list[str]) -> st
 <div class="layout">
     <nav aria-label="Wybór oddziału">
         <div class="nav-heading">Oddziały</div>
-        <div class="class-list">
 {nav_links(class_ids)}
-        </div>
     </nav>
     <main>
         <div class="topbar">
@@ -678,7 +744,7 @@ def render_page(source_text: str, class_ids: list[str], tables: list[str]) -> st
             <div class="date-badge">{html.escape(plan_date)}</div>
         </div>
         <div class="mobile-classes" aria-label="Wybór oddziału">
-{nav_links(class_ids)}
+{mobile_nav_links(class_ids)}
         </div>
         <div class="table-shell">
 {chr(10).join(tables)}
