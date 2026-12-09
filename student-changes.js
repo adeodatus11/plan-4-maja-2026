@@ -38,6 +38,14 @@
     // Kratka bez lekcji w planie bazowym (pomija dopisane już znaczniki zmian).
     const isFree = cell => !!cell && Array.from(cell.childNodes).every(node => node.classList?.contains("student-change") || !String(node.textContent || "").trim());
 
+    // Komórka nauczyciela pokazuje imię i nazwisko, a inicjały trzyma w data-teacher.
+    function teacherCode(cell) {
+        if (!cell) return "";
+        const copy = cell.cloneNode(true);
+        copy.querySelectorAll("[data-teacher]").forEach(node => node.replaceWith(node.dataset.teacher));
+        return String(copy.textContent || "").trim();
+    }
+
     function matchingCell(table, change, roomColumn) {
         // Lekcja w godzinie, w której oddział nie ma zajęć w planie bazowym.
         if (change.freeSlot) {
@@ -55,7 +63,7 @@
         grid.forEach((row) => {
             if (Number(String(row[0]?.textContent || "").trim()) !== change.period) return;
             // Teacher identifies the parallel lesson even when the class table omits group labels.
-            if (!change.sourceTeacher || String(row[logicalColumn + 1]?.textContent || "").trim() !== change.sourceTeacher) return;
+            if (!change.sourceTeacher || teacherCode(row[logicalColumn + 1]) !== change.sourceTeacher) return;
             const subjectCell = row[logicalColumn];
             const group = normalize(subjectCell?.querySelector(".g")?.textContent);
             if (group && change.groupName && group !== normalize(change.groupName)) return;

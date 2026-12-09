@@ -134,7 +134,9 @@ def annotate(html: str, index) -> tuple[str, dict[str, int]]:
                     continue
                 seen.add((id(subject_cell), day))
                 subject = clean(subject_cell.get_text())
-                teacher = clean(teacher_cell.get_text() if teacher_cell is not None else "")
+                # Komórka może pokazywać imię i nazwisko; inicjały są wtedy w data-teacher.
+                tagged = teacher_cell.find(attrs={"data-teacher": True}) if teacher_cell is not None else None
+                teacher = clean(tagged["data-teacher"] if tagged is not None else (teacher_cell.get_text() if teacher_cell is not None else ""))
                 room = clean(room_cell.get_text() if room_cell is not None else "")
                 if not subject or not teacher:
                     continue

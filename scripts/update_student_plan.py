@@ -166,16 +166,60 @@ def mark_lesson_time_cells(table_html: str) -> str:
     )
 
 
+# Poprawki nazwisk, które eksport podaje błędnie.
+TEACHER_NAME_FIXES = {"SE": "Eleonora Smirnow-Zechman"}
+
+TABLE_CELL = re.compile(r"<td(?P<attrs>[^>]*)>(?P<body>.*?)</td>", re.S)
+
+
+def teacher_label(code: str, name: str) -> str:
+    """Pełne imię i nazwisko; inicjały zostają w data-teacher dla student-changes.js."""
+    return (
+        f'<span class="teacher-name" data-teacher="{html.escape(code)}" '
+        f'title="{html.escape(name)} ({html.escape(code)})">{html.escape(name)}</span>'
+    )
+
+
+def clean_teacher_names(teachers: dict[str, str]) -> dict[str, str]:
+    names = {code: re.sub(r"\s*-\s*", "-", name) for code, name in teachers.items()}
+    names.update(TEACHER_NAME_FIXES)
+    return names
+
+
+def add_teacher_names(table_html: str, teachers: dict[str, str]) -> str:
+    """Zamienia inicjały w komórce nauczyciela (tuż po komórce przedmiotu) na imię i nazwisko."""
+    names = clean_teacher_names(teachers)
+    out = []
+    pos = 0
+    previous = None
+    for match in TABLE_CELL.finditer(table_html):
+        body = match.group("body")
+        code = re.sub(r"<[^>]+>", "", body).strip()
+        replace = (
+            previous is not None
+            and re.search(r'class="l\b', previous.group("attrs"))
+            and re.sub(r"<[^>]+>|\s", "", previous.group("body"))
+            and code in names
+            and "teacher-name" not in body
+        )
+        if replace:
+            out.append(table_html[pos : match.start("body")])
+            out.append(teacher_label(code, names[code]))
+            pos = match.end("body")
+        previous = match
+    out.append(table_html[pos:])
+    return "".join(out)
+
+
 def simplify_internal_links(table_html: str) -> str:
-    table_html = table_html.replace('<a href="#SE">SE</a>', '<span title="Eleonora Smirnow-Zechman" aria-label="Eleonora Smirnow-Zechman">SE</span>')
     return re.sub(r'<a href="#[^"]+">([^<]*)</a>', r"\1", table_html)
 
 
-def normalize_table(table_html: str) -> str:
+def normalize_table(table_html: str, teachers: dict[str, str]) -> str:
     table_html = mark_lesson_time_cells(table_html)
     table_html = table_html.replace(" – ", " - ")
     table_html = simplify_internal_links(table_html)
-    return table_html
+    return add_teacher_names(table_html, teachers)
 
 
 def newest_teacher_plan() -> Path:
@@ -370,6 +414,13 @@ def render_page(source_text: str, class_ids: list[str], tables: list[str]) -> st
 
         .mobile-separator {{
             display: none;
+        }}
+
+        .teacher-name {{
+            display: inline-block;
+            min-width: 6.5rem;
+            font-size: .9em;
+            line-height: 1.2;
         }}
 
         .class-link {{
@@ -833,7 +884,7 @@ def main() -> None:
         if not homeroom:
             missing_homerooms.append(plan_id)
         table = add_homeroom_to_caption(table, plan_id, homeroom)
-        tables.append(normalize_table(table))
+        tables.append(normalize_table(table, teachers))
 
     output.write_text(
         render_page(source_text, class_ids, tables),
