@@ -79,8 +79,11 @@ async function create(data=payload) {
  // Pierwszy dzień roboczy po paczce, którego nie dotyka żadne przeniesienie.
  let afterPackage=nextWeekday(payload.validTo);
  while(touches(afterPackage)) afterPackage=nextWeekday(afterPackage);
- assert.ok(afterPackage<=doc.getElementById('plan-date').max,`Data kontrolna ${afterPackage} wypada poza okresem planu`);
- choose(afterPackage);assert.equal(doc.querySelectorAll('.student-change').length,0,afterPackage);assert.ok(doc.getElementById('plan-data-status').textContent.includes('Brak opublikowanej'));
+ // Paczka sięgająca końca okresu planu (np. ostatni tydzień przed nowym planem)
+ // nie ma takiego dnia w planie — wtedy nie ma czego sprawdzać.
+ if(afterPackage<=doc.getElementById('plan-date').max){
+  choose(afterPackage);assert.equal(doc.querySelectorAll('.student-change').length,0,afterPackage);assert.ok(doc.getElementById('plan-data-status').textContent.includes('Brak opublikowanej'));
+ }
  // Przeniesienie celujące poza okres paczki musi być widoczne w nowym miejscu.
  for(const t of payload.transfers.filter(c=>c.type==='transfer'&&(c.toDate<payload.validFrom||c.toDate>payload.validTo))){
   if(t.toDate>doc.getElementById('plan-date').max||[0,6].includes(new Date(t.toDate+'T12:00:00Z').getUTCDay())) continue;
