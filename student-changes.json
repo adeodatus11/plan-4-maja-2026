@@ -5563,6 +5563,40 @@
       "teacher": "Nestoruk Lidia",
       "fromRoom": "17",
       "toRoom": "3"
+    },
+    {
+      "date": "2026-12-11",
+      "period": 5,
+      "className": "1TFB",
+      "groupName": "gr2",
+      "sourceTeacher": "MG",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "room",
+      "toDate": "2026-12-11",
+      "toPeriod": 5,
+      "subject": "Język angielski",
+      "teacher": "Granatowska Mariola",
+      "fromRoom": "43",
+      "toRoom": "32"
+    },
+    {
+      "date": "2026-12-11",
+      "period": 8,
+      "className": "1TH",
+      "groupName": "gr2",
+      "sourceTeacher": "MG",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "room",
+      "toDate": "2026-12-11",
+      "toPeriod": 8,
+      "subject": "Język angielski",
+      "teacher": "Granatowska Mariola",
+      "fromRoom": "43",
+      "toRoom": "34"
     }
   ],
   "validFrom": "2026-12-07",
