@@ -4548,7 +4548,7 @@
       "type": "substitution",
       "subject": "Matematyka",
       "message": "Filipiak Wiesław",
-      "room": "17"
+      "room": "27"
     },
     {
       "date": "2026-12-11",
@@ -4646,7 +4646,7 @@
       "type": "substitution",
       "subject": "Matematyka",
       "message": "Filipiak Wiesław",
-      "room": "17"
+      "room": "27"
     },
     {
       "date": "2026-12-11",
@@ -5515,6 +5515,40 @@
     },
     {
       "date": "2026-12-11",
+      "period": 5,
+      "className": "4TH",
+      "groupName": "",
+      "sourceTeacher": "WB",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "room",
+      "toDate": "2026-12-11",
+      "toPeriod": 5,
+      "subject": "Fizyka",
+      "teacher": "Biczysko Wojciech",
+      "fromRoom": "17",
+      "toRoom": "22"
+    },
+    {
+      "date": "2026-12-11",
+      "period": 5,
+      "className": "1CB",
+      "groupName": "",
+      "sourceTeacher": "MU",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "room",
+      "toDate": "2026-12-11",
+      "toPeriod": 5,
+      "subject": "Biologia",
+      "teacher": "Mucha Anna",
+      "fromRoom": "34",
+      "toRoom": "28"
+    },
+    {
+      "date": "2026-12-11",
       "period": 2,
       "className": "1FC",
       "groupName": "",
@@ -5528,7 +5562,7 @@
       "subject": "Zajęcia z wychowawcą",
       "teacher": "Nestoruk Lidia",
       "fromRoom": "17",
-      "toRoom": "17"
+      "toRoom": "3"
     }
   ],
   "validFrom": "2026-12-07",
