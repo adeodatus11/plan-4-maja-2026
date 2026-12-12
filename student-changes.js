@@ -138,9 +138,13 @@
             title: "Trzech Króli — dzień ustawowo wolny",
             note: "W szkole nie odbywają się zajęcia.",
         },
+        "2027-01-05": {
+            title: "Egzaminy semestralne — klasa 1B",
+            note: "Słuchacze 1B (1 semestr branżowej szkoły II stopnia) piszą w tym dniu egzaminy semestralne. Pozostałe klasy — zajęcia według planu.",
+        },
         "2027-01-08": {
-            title: "Egzamin zawodowy — dzień wolny od zajęć dydaktycznych dla klas technikum i branżowej szkoły I stopnia",
-            note: "Klasy 1–5 technikum i klasy 1–3 branżowej szkoły I stopnia nie mają w tym dniu zajęć. Klasy branżowej szkoły II stopnia — zajęcia według planu.",
+            title: "Egzamin zawodowy (część pisemna) — dzień wolny od zajęć dydaktycznych",
+            note: "Klasy 1–5 technikum i słuchacze branżowej szkoły II stopnia nie mają w tym dniu zajęć — z wyjątkiem klasy 1B, która pisze egzaminy semestralne. Klasy 1–3 branżowej szkoły I stopnia — dzień do dyspozycji pracodawcy.",
         },
         "2027-01-18": {
             dayOff: true,
