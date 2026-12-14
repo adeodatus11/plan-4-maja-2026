@@ -2,10 +2,12 @@ const {JSDOM}=require('jsdom');
 const fs=require('fs'), path=require('path'), assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
 const payload=JSON.parse(fs.readFileSync(path.join(root,'student-changes.json')));
-const html=fs.readFileSync(path.join(root,'plan-lekcji-2026-09-07.html'),'utf8');
+// Aktualny plan to strona, na którą przekierowuje index.html.
+const planPage=/url=(plan-lekcji-[\d-]+\.html)/.exec(fs.readFileSync(path.join(root,'index.html'),'utf8'))[1];
+const html=fs.readFileSync(path.join(root,planPage),'utf8');
 const source=fs.readFileSync(path.join(root,'student-changes.js'),'utf8');
 async function create(data=payload) {
- const dom=new JSDOM(html,{runScripts:'outside-only',url:`https://plan.szkolamistrzow.info/plan-lekcji-2026-09-07.html?date=${payload.validFrom}`});
+ const dom=new JSDOM(html,{runScripts:'outside-only',url:`https://plan.szkolamistrzow.info/${planPage}?date=${payload.validFrom}`});
  dom.window.fetch=async()=>({ok:true,json:async()=>data});
  dom.window.eval(source);
  await new Promise(resolve=>setImmediate(resolve));
@@ -125,6 +127,7 @@ async function create(data=payload) {
  // Jednorazowe zmiany dnia: 13.10 skrócone lekcje od 8., 14.10 dzień wolny (DEN).
  const notice=doc.getElementById('plan-special-day');
  const timeOf=(table,period)=>[...table.tBodies[0].rows].find(r=>r.cells[0]?.textContent.trim()===String(period))?.cells[1].textContent.trim();
+ if(minDate<='2026-10-13'){
  choose('2026-10-13');
  assert.equal(doc.querySelector('.table-shell').hidden,false,'13.10 musi pokazywać plan');
  assert.equal(notice.hidden,false,'Brak komunikatu o skróconych lekcjach 13.10');
@@ -143,6 +146,17 @@ async function create(data=payload) {
  assert.equal(notice.hidden,true,'Komunikat nie może zostać na innym dniu');assert.equal(doc.querySelector('.table-shell').hidden,false);
  for(const t of doc.querySelectorAll('table.plan')){ const got=timeOf(t,8); if(got!==undefined) assert.equal(got,'14:05 - 14:50',`${t.id} lekcja 8 po 13.10`); }
  assert.equal(doc.querySelectorAll('.time-changed').length,0);
+ } else {
+  // Plan od 14.12: przerwa świąteczna i ferie to dni wolne, 08.01 tylko komunikat.
+  choose('2026-12-14');
+  assert.equal(doc.querySelector('.table-shell').hidden,false,'14.12 musi pokazywać plan');assert.equal(notice.hidden,true);
+  choose('2026-12-23');
+  assert.equal(doc.querySelector('.table-shell').hidden,true,'23.12 to przerwa świąteczna');assert.equal(notice.hidden,false);
+  choose('2027-01-08');
+  assert.equal(doc.querySelector('.table-shell').hidden,false,'08.01 BS II ma zajęcia');assert.equal(notice.hidden,false);
+  choose('2027-01-19');
+  assert.equal(doc.querySelector('.table-shell').hidden,true,'19.01 to ferie');
+ }
  choose('2027-01-01');assert.equal(doc.querySelector('.table-shell').hidden,true);
  console.log('PASS: all dates, all substitutions, transfer source/target, reset, navigation, weekend, one-off days and publication bounds');
 })().catch(e=>{console.error(e);process.exit(1)});
