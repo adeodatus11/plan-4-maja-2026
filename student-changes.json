@@ -45,7 +45,7 @@
     {
       "date": "2026-12-14",
       "period": 1,
-      "className": "4TFB",
+      "className": "5TFB",
       "groupName": "relu",
       "sourceTeacher": "PS",
       "sourceGroups": [
@@ -59,7 +59,7 @@
     {
       "date": "2026-12-14",
       "period": 1,
-      "className": "5TFB",
+      "className": "4TFB",
       "groupName": "relu",
       "sourceTeacher": "PS",
       "sourceGroups": [
@@ -1046,8 +1046,8 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Podstawy fryzjerstwa",
-      "message": "Leńczowska Iwona",
+      "subject": "Zajęcia z wychowawcą",
+      "message": "Najwer Maciej",
       "room": "2"
     },
     {
@@ -1146,7 +1146,7 @@
       "type": "substitution",
       "subject": "Podstawy fryzjerstwa",
       "message": "Krzemińska Beata",
-      "room": "2"
+      "room": "3"
     },
     {
       "date": "2026-12-15",
@@ -1172,9 +1172,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Podstawy fryzjerstwa",
-      "message": "Leńczowska Iwona",
-      "room": "2"
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
     },
     {
       "date": "2026-12-15",
