@@ -290,15 +290,36 @@ def build_changes(substitutions_path: Path, transfers_path: Path, plan_xml: Path
     return payload
 
 
+def limit_to_plan(payload: dict, plan_from: str) -> dict:
+    """Zostawia zmiany od początku obowiązywania aktualnego planu.
+
+    Eksport bywa szerszy (np. od 01.09), a plan uczniowski pokazuje tylko
+    aktualny plan bazowy — wcześniejszych dni nie da się na nim poprawnie
+    oznaczyć (inne oddziały, inny układ lekcji)."""
+    payload["substitutions"] = [x for x in payload["substitutions"] if x["date"] >= plan_from]
+    payload["transfers"] = [
+        x for x in payload["transfers"] if max(x["date"], x.get("toDate") or x["date"]) >= plan_from
+    ]
+    payload["validFrom"] = max(payload["validFrom"], plan_from)
+    if payload["validFrom"] > payload["validTo"]:
+        raise ValueError(f"Paczka kończy się ({payload['validTo']}) przed początkiem planu ({plan_from})")
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Buduje bezpieczną nakładkę zmian dla planu uczniowskiego.")
     parser.add_argument("substitutions", type=Path)
     parser.add_argument("transfers", type=Path)
     parser.add_argument("--output", type=Path, default=ROOT / "student-changes.json")
     parser.add_argument("--plan-xml", type=Path, help="XML aktualnego planu do identyfikacji nauczycieli i grup")
+    parser.add_argument("--plan-from", help="RRRR-MM-DD: pomiń zmiany sprzed początku obowiązywania aktualnego planu")
     args = parser.parse_args()
 
     payload = build_changes(args.substitutions.resolve(), args.transfers.resolve(), args.plan_xml)
+    if args.plan_from:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.plan_from):
+            parser.error("--plan-from musi mieć postać RRRR-MM-DD")
+        payload = limit_to_plan(payload, args.plan_from)
     args.output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Zapisano {args.output}: {len(payload['substitutions'])} zastępstw, {len(payload['transfers'])} zmian sali")
 
