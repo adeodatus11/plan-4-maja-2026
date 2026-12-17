@@ -3013,6 +3013,34 @@
     {
       "date": "2026-12-18",
       "period": 1,
+      "className": "1FC",
+      "groupName": "gr2",
+      "sourceTeacher": "DK",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-18",
+      "period": 1,
+      "className": "2TFB",
+      "groupName": "gr1",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Jaworska Edyta",
+      "room": "prF3"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 1,
       "className": "2FB",
       "groupName": "",
       "sourceTeacher": "JA",
@@ -3069,6 +3097,34 @@
     {
       "date": "2026-12-18",
       "period": 2,
+      "className": "1FC",
+      "groupName": "gr2",
+      "sourceTeacher": "DK",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-18",
+      "period": 2,
+      "className": "2TFB",
+      "groupName": "gr1",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Jaworska Edyta",
+      "room": "prF3"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 2,
       "className": "2K",
       "groupName": "gr2",
       "sourceTeacher": "MG",
@@ -3077,8 +3133,8 @@
       ],
       "type": "substitution",
       "subject": "Technika w produkcji gastronomicznej",
-      "message": "Mocarski Arkadiusz",
-      "room": "33"
+      "message": "Kończyńska Małgorzata",
+      "room": "3"
     },
     {
       "date": "2026-12-18",
@@ -3105,8 +3161,8 @@
       ],
       "type": "substitution",
       "subject": "Technika w produkcji gastronomicznej",
-      "message": "Mocarski Arkadiusz",
-      "room": "33"
+      "message": "Kończyńska Małgorzata",
+      "room": "3"
     },
     {
       "date": "2026-12-18",
@@ -3121,6 +3177,34 @@
       "subject": "Biologia",
       "message": "Mucha Anna",
       "room": "28"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 3,
+      "className": "1FC",
+      "groupName": "gr2",
+      "sourceTeacher": "DK",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-18",
+      "period": 3,
+      "className": "2TFB",
+      "groupName": "gr1",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Jaworska Edyta",
+      "room": "prF3"
     },
     {
       "date": "2026-12-18",
@@ -3148,7 +3232,7 @@
       "type": "substitution",
       "subject": "Chemia",
       "message": "Kończyńska Małgorzata",
-      "room": "30"
+      "room": "3"
     },
     {
       "date": "2026-12-18",
@@ -3177,6 +3261,20 @@
       "subject": "Język angielski",
       "message": "Galert Anna",
       "room": "05"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 4,
+      "className": "2TFB",
+      "groupName": "gr1",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Jaworska Edyta",
+      "room": "prF3"
     },
     {
       "date": "2026-12-18",
@@ -3244,9 +3342,9 @@
         "tech.fryz."
       ],
       "type": "substitution",
-      "subject": "Wychowanie fizyczne",
-      "message": "Dalach Krystyna",
-      "room": "17"
+      "subject": "Geografia",
+      "message": "Smereka Alicja",
+      "room": "31"
     },
     {
       "date": "2026-12-18",
@@ -3261,6 +3359,20 @@
       "subject": "Chemia",
       "message": "Hudziec Agnieszka",
       "room": "26"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 5,
+      "className": "2TFB",
+      "groupName": "gr1",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Jaworska Edyta",
+      "room": "prF3"
     },
     {
       "date": "2026-12-18",
@@ -3329,8 +3441,36 @@
       ],
       "type": "substitution",
       "subject": "Zajęcia z wychowawcą",
-      "message": "Dalach Krystyna",
+      "message": "Kończyńska Małgorzata",
       "room": "3"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 6,
+      "className": "1TFA",
+      "groupName": "gr2",
+      "sourceTeacher": "DK",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-18",
+      "period": 6,
+      "className": "2TFB",
+      "groupName": "gr1",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Jaworska Edyta",
+      "room": "prF3"
     },
     {
       "date": "2026-12-18",
@@ -3391,6 +3531,34 @@
     {
       "date": "2026-12-18",
       "period": 7,
+      "className": "1TFA",
+      "groupName": "gr2",
+      "sourceTeacher": "DK",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-18",
+      "period": 7,
+      "className": "2TFB",
+      "groupName": "gr1",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
+      "message": "Jaworska Edyta",
+      "room": "prF3"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 7,
       "className": "1B",
       "groupName": "gr1",
       "sourceTeacher": "MG",
@@ -3447,6 +3615,34 @@
     {
       "date": "2026-12-18",
       "period": 8,
+      "className": "1TFA",
+      "groupName": "gr2",
+      "sourceTeacher": "DK",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-18",
+      "period": 8,
+      "className": "3TFA",
+      "groupName": "",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Edukacja obywatelska",
+      "message": "Kopij Marcin",
+      "room": "4"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 8,
       "className": "4TFB",
       "groupName": "",
       "sourceTeacher": "JA",
@@ -3485,6 +3681,20 @@
       "subject": "",
       "message": "Uczniowie zwolnieni do domu",
       "room": ""
+    },
+    {
+      "date": "2026-12-18",
+      "period": 9,
+      "className": "3TFA",
+      "groupName": "",
+      "sourceTeacher": "DP",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Zając Ewa",
+      "room": "bib"
     },
     {
       "date": "2026-12-18",
