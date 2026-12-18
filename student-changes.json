@@ -3041,6 +3041,20 @@
     {
       "date": "2026-12-18",
       "period": 1,
+      "className": "1FA",
+      "groupName": "gr2",
+      "sourceTeacher": "Gt",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 1,
       "className": "2FB",
       "groupName": "",
       "sourceTeacher": "JA",
@@ -3121,6 +3135,20 @@
       "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
       "message": "Jaworska Edyta",
       "room": "prF3"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 2,
+      "className": "1FB",
+      "groupName": "gr1",
+      "sourceTeacher": "Gt",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
     },
     {
       "date": "2026-12-18",
@@ -3258,9 +3286,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Język angielski",
-      "message": "Galert Anna",
-      "room": "05"
+      "subject": "Chemia",
+      "message": "Kończyńska Małgorzata",
+      "room": "3"
     },
     {
       "date": "2026-12-18",
@@ -3275,6 +3303,20 @@
       "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
       "message": "Jaworska Edyta",
       "room": "prF3"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 4,
+      "className": "1K",
+      "groupName": "gr1",
+      "sourceTeacher": "Gt",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Język angielski",
+      "message": "Biezmienow Małgorzata",
+      "room": "32"
     },
     {
       "date": "2026-12-18",
@@ -3377,6 +3419,20 @@
     {
       "date": "2026-12-18",
       "period": 5,
+      "className": "1TFA",
+      "groupName": "gr2",
+      "sourceTeacher": "Gt",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Zając Ewa",
+      "room": "bib"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 5,
       "className": "3TFB",
       "groupName": "gr2",
       "sourceTeacher": "MG",
@@ -3475,6 +3531,20 @@
     {
       "date": "2026-12-18",
       "period": 6,
+      "className": "1S",
+      "groupName": "gr2",
+      "sourceTeacher": "Gt",
+      "sourceGroups": [
+        "gr2"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Zając Ewa",
+      "room": "bib"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 6,
       "className": "1TH",
       "groupName": "gr2",
       "sourceTeacher": "MG",
@@ -3555,6 +3625,20 @@
       "subject": "Zajęcia praktyczne - wykonywanie usług fryzjerskich",
       "message": "Jaworska Edyta",
       "room": "prF3"
+    },
+    {
+      "date": "2026-12-18",
+      "period": 7,
+      "className": "1CB",
+      "groupName": "gr1",
+      "sourceTeacher": "Gt",
+      "sourceGroups": [
+        "gr1"
+      ],
+      "type": "substitution",
+      "subject": "Język angielski",
+      "message": "Biezmienow Małgorzata",
+      "room": "32"
     },
     {
       "date": "2026-12-18",
