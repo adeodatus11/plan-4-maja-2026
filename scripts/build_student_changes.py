@@ -186,6 +186,10 @@ def build_changes(substitutions_path: Path, transfers_path: Path, plan_xml: Path
             (shorts, names) for shorts, names in at_slot
             if not wanted or any(n.casefold() in (wanted, "cała klasa") for n in names)
         ]
+        # Grupa z arkusza nazwana inaczej niż w planie (t.usfryz wobec tech.fryz.),
+        # a oddział ma o tej porze tylko jedną lekcję — to ona jest przenoszona.
+        if by_group and not fitting and len(at_slot) == 1:
+            fitting = at_slot
         if by_group and len(fitting) == 1 and fitting[0][0]:
             shorts, names = fitting[0]
             print(f"Lekcja wskazana przez grupę, nie nauczyciela: {class_name}|{group_name} ({date}, lekcja {period}) -> {shorts[0]}")
@@ -272,6 +276,14 @@ def build_changes(substitutions_path: Path, transfers_path: Path, plan_xml: Path
             "toRoom": target["room"],
         })
 
+    # Zastępstwo na lekcji, na którą dziennik przeniósł lekcję tej samej grupy,
+    # to ta sama przeniesiona lekcja — pokazuje ją już wpis przeniesienia.
+    targets = {(t["toDate"], t["toPeriod"], t["className"]) for t in transfers if t["type"] == "transfer"}
+    substitutions = [
+        s for s in substitutions
+        if not (s["type"] == "substitution" and not s["sourceGroups"]
+                and (s["date"], s["period"], s["className"]) in targets)
+    ]
     payload = {"substitutions": substitutions, "transfers": transfers}
     forbidden = {"payment", "reason", "note", "absent", "uwagi", "płat", "plat"}
     serialized_keys = " ".join(

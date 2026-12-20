@@ -83,7 +83,10 @@ async function create(data=payload) {
  while(touches(afterPackage)) afterPackage=nextWeekday(afterPackage);
  // Paczka sięgająca końca okresu planu (np. ostatni tydzień przed nowym planem)
  // nie ma takiego dnia w planie — wtedy nie ma czego sprawdzać.
- if(afterPackage<=doc.getElementById('plan-date').max){
+ // Dni wolne z kalendarza (np. przerwa świąteczna) mają własny komunikat — pomijamy je.
+ const max=doc.getElementById('plan-date').max;
+ while(afterPackage<=max){choose(afterPackage);if(!doc.getElementById('plan-data-status').textContent.startsWith('Dzień wolny'))break;afterPackage=nextWeekday(afterPackage);while(touches(afterPackage))afterPackage=nextWeekday(afterPackage);}
+ if(afterPackage<=max){
   choose(afterPackage);assert.equal(doc.querySelectorAll('.student-change').length,0,afterPackage);assert.ok(doc.getElementById('plan-data-status').textContent.includes('Brak opublikowanej'));
  }
  // Przeniesienie celujące poza okres paczki musi być widoczne w nowym miejscu.
