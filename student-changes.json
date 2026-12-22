@@ -1347,6 +1347,20 @@
     {
       "date": "2026-12-22",
       "period": 3,
+      "className": "3FA",
+      "groupName": "",
+      "sourceTeacher": "MU",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-22",
+      "period": 3,
       "className": "4TH",
       "groupName": "DZ",
       "sourceTeacher": "MP",
@@ -1434,6 +1448,20 @@
       "className": "3TFA",
       "groupName": "",
       "sourceTeacher": "ML",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie przychodzą później",
+      "room": ""
+    },
+    {
+      "date": "2026-12-22",
+      "period": 4,
+      "className": "1FB",
+      "groupName": "",
+      "sourceTeacher": "MU",
       "sourceGroups": [
         "Cała klasa"
       ],
@@ -1571,6 +1599,20 @@
     {
       "date": "2026-12-22",
       "period": 5,
+      "className": "1CA",
+      "groupName": "",
+      "sourceTeacher": "MU",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Zając Ewa",
+      "room": "bib"
+    },
+    {
+      "date": "2026-12-22",
+      "period": 5,
       "className": "3FC",
       "groupName": "",
       "sourceTeacher": "MP",
@@ -1697,6 +1739,20 @@
     {
       "date": "2026-12-22",
       "period": 6,
+      "className": "1FB",
+      "groupName": "",
+      "sourceTeacher": "MU",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Język angielski",
+      "message": "Granatowska Mariola",
+      "room": "42"
+    },
+    {
+      "date": "2026-12-22",
+      "period": 6,
       "className": "3FC",
       "groupName": "",
       "sourceTeacher": "MP",
@@ -1819,6 +1875,20 @@
       "subject": "Podstawy fryzjerstwa",
       "message": "Krzemińska Beata",
       "room": "2"
+    },
+    {
+      "date": "2026-12-22",
+      "period": 7,
+      "className": "1CA",
+      "groupName": "",
+      "sourceTeacher": "MU",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "substitution",
+      "subject": "Zajęcia biblioteczne",
+      "message": "Wrzeszcz Barbara",
+      "room": "bib"
     },
     {
       "date": "2026-12-22",
@@ -1952,6 +2022,20 @@
       "className": "2FB",
       "groupName": "",
       "sourceTeacher": "SM",
+      "sourceGroups": [
+        "Cała klasa"
+      ],
+      "type": "message",
+      "subject": "",
+      "message": "Uczniowie zwolnieni do domu",
+      "room": ""
+    },
+    {
+      "date": "2026-12-22",
+      "period": 8,
+      "className": "3CA",
+      "groupName": "",
+      "sourceTeacher": "MU",
       "sourceGroups": [
         "Cała klasa"
       ],
