@@ -1886,9 +1886,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Zajęcia biblioteczne",
-      "message": "Wrzeszcz Barbara",
-      "room": "bib"
+      "subject": "Historia",
+      "message": "Kaczorowski Waldemar",
+      "room": "18"
     },
     {
       "date": "2026-12-22",
@@ -2012,9 +2012,9 @@
         "tech.fryz."
       ],
       "type": "substitution",
-      "subject": "Zajęcia biblioteczne",
-      "message": "Wrzeszcz Barbara",
-      "room": "bib"
+      "subject": "Techniki fryzjerskie",
+      "message": "Jaworska Edyta",
+      "room": "6"
     },
     {
       "date": "2026-12-22",
@@ -2082,9 +2082,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Zajęcia biblioteczne",
-      "message": "Wrzeszcz Barbara",
-      "room": "bib"
+      "subject": "Geografia",
+      "message": "Smereka Alicja",
+      "room": "31"
     },
     {
       "date": "2026-12-22",
@@ -2236,9 +2236,9 @@
         "Cała klasa"
       ],
       "type": "substitution",
-      "subject": "Zajęcia biblioteczne",
-      "message": "Wrzeszcz Barbara",
-      "room": "bib"
+      "subject": "Matematyka",
+      "message": "Filipiak Wiesław",
+      "room": "23"
     },
     {
       "date": "2026-12-22",
@@ -2657,6 +2657,23 @@
     },
     {
       "date": "2026-12-22",
+      "period": 3,
+      "className": "3K",
+      "groupName": "kucharz",
+      "sourceTeacher": "Mr",
+      "sourceGroups": [
+        "kucharz"
+      ],
+      "type": "room",
+      "toDate": "2026-12-22",
+      "toPeriod": 3,
+      "subject": "Technologia gastronomiczna z towaroznawstwem",
+      "teacher": "Mocarski Arkadiusz",
+      "fromRoom": "29",
+      "toRoom": "37"
+    },
+    {
+      "date": "2026-12-22",
       "period": 4,
       "className": "4TFA",
       "groupName": "",
@@ -2671,6 +2688,23 @@
       "teacher": "Krzemińska Beata",
       "fromRoom": "5",
       "toRoom": "2"
+    },
+    {
+      "date": "2026-12-22",
+      "period": 4,
+      "className": "3K",
+      "groupName": "kucharz",
+      "sourceTeacher": "Mr",
+      "sourceGroups": [
+        "kucharz"
+      ],
+      "type": "room",
+      "toDate": "2026-12-22",
+      "toPeriod": 4,
+      "subject": "Technologia gastronomiczna z towaroznawstwem",
+      "teacher": "Mocarski Arkadiusz",
+      "fromRoom": "29",
+      "toRoom": "37"
     },
     {
       "date": "2026-12-22",
